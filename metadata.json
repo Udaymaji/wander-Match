@@ -1,0 +1,6 @@
+{
+  "name": "Travel Companion Matching Platform",
+  "description": "An interactive, visual platform for finding travel companions, matching dynamic itineraries, and planning trips with AI compatibility analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
